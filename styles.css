@@ -1,0 +1,24 @@
+
+body{font-family: Arial, Helvetica, sans-serif; margin:0; padding:12px; width:320px; color:#eaeef2; background:#0f1720;}
+.container h2{margin:0 0 8px 0; font-size:18px;}
+.row{margin:8px 0; display:flex; flex-direction:column;}
+.row > label{display:flex; justify-content:space-between; align-items:center;}
+input[type=file]{margin-top:6px;}
+input[type=range]{width:100%;}
+input[type=range]:disabled{opacity:0.5; cursor:not-allowed;}
+input[type=checkbox]{margin:0 4px 0 0; cursor:pointer; accent-color:#2563eb;}
+.checkbox-label{font-size:12px; color:#9aa6b2; display:flex; align-items:center; cursor:pointer; margin-left:auto;}
+.checkbox-label:hover{color:#cbd5e1;}
+select{margin-top:6px; padding:6px; border-radius:4px; border:1px solid #374151; background:#1f2937; color:#eaeef2; cursor:pointer; font-size:13px;}
+.arrow-controls{display:flex; flex-direction:column; align-items:center; gap:4px; margin-top:6px; padding:8px; background:#1f2937; border-radius:6px;}
+.arrow-middle{display:flex; gap:4px;}
+.arrow-btn{width:40px; height:40px; padding:0; border-radius:4px; border:1px solid #374151; background:#374151; color:#eaeef2; cursor:pointer; font-size:16px; transition:all 0.2s;}
+.arrow-btn:hover{background:#4b5563; border-color:#6b7280;}
+.arrow-btn:active{background:#2563eb; transform:scale(0.95);}
+.buttons{display:flex; gap:6px; margin-top:8px;}
+button{flex:1; padding:8px; border-radius:6px; border:none; cursor:pointer; background:#2563eb; color:white;}
+button#remove{background:#ef4444;}
+button#toggle{background:#10b981;}
+.tips{font-size:12px; color:#9aa6b2; margin-top:8px;}
+.footer{font-size:11px; color:#6b7280; margin-top:10px;}
+label{font-size:13px; color:#cbd5e1;}

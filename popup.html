@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Figma Overlay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Figma Overlay</h2>
+    <label class="row">Upload Figma PNG
+      <input id="file" type="file" accept="image/png" />
+    </label>
+
+    <div class="row">
+      <label>Opacity <span id="opLabel">70%</span></label>
+      <input id="opacity" type="range" min="0" max="100" value="70" />
+    </div>
+
+    <div class="row">
+      <label>
+        Scale <span id="scaleLabel">100%</span>
+        <label class="checkbox-label">
+          <input id="autoScale" type="checkbox" />
+          Auto-fit
+        </label>
+      </label>
+      <input id="scale" type="range" min="10" max="300" value="100" />
+    </div>
+
+    <div class="row">
+      <label>Position</label>
+      <select id="position">
+        <option value="top-left">Top Left</option>
+        <option value="top-center">Top Center</option>
+        <option value="top-right">Top Right</option>
+        <option value="center-left">Center Left</option>
+        <option value="center" selected>Center</option>
+        <option value="center-right">Center Right</option>
+        <option value="bottom-left">Bottom Left</option>
+        <option value="bottom-center">Bottom Center</option>
+        <option value="bottom-right">Bottom Right</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label>Nudge Position</label>
+      <div class="arrow-controls">
+        <button id="arrow-up" class="arrow-btn" title="Move Up">▲</button>
+        <div class="arrow-middle">
+          <button id="arrow-left" class="arrow-btn" title="Move Left">◄</button>
+          <button id="arrow-right" class="arrow-btn" title="Move Right">►</button>
+        </div>
+        <button id="arrow-down" class="arrow-btn" title="Move Down">▼</button>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="apply">Apply</button>
+      <button id="toggle">Toggle O</button>
+      <button id="reset">Reset</button>
+      <button id="remove">Remove</button>
+    </div>
+
+    <p class="tips">Tips: Use mouse to drag overlay on page. Arrow keys nudge 1px (Shift+Arrow = 10px). Works in popup & on page.</p>
+    <div class="footer">Figma Overlay — Local use</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
